@@ -1,13 +1,16 @@
-/********************************************************************************
-* WEB422 – Assignment 03
-*
+/********************************************************************************** 
+* 
+* WEB422 – Assignment 3
+* 
 * I declare that this assignment is my own work in accordance with Seneca's
 * Academic Integrity Policy:
 *
-* https://www.senecapolytechnic.ca/about/policies/academic-integrity-policy.html
+* https://www.senecapolytechnic.ca/about/policies/academic-integrity-policy.html 
+* 
+* Name: Avery Lyu, Student ID: 1832344235, Date: 10-Apr-26
 *
-* Name: Avery Lyu Student ID: 183244235 Date: 10-Apr-26
-*
+* Vercel App (Deployed) Link: https://web422-mybook.vercel.app 
+* 
 ********************************************************************************/
 
 import { useRouter } from 'next/router';
