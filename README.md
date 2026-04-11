@@ -1,40 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Seneca WEB422 Project  
+**Author:** Avery Lyu  
+**Date:** April 10, 2026  
 
-## Getting Started
+## 🔗 Live Demo
+👉 https://web422-mybook.vercel.app  
 
-First, run the development server:
+## 📌 Project Objective
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This project is a full-stack web application built using Next.js and React, designed to interact with the Open Library Books API to provide a rich and interactive user experience for browsing book data.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The application evolves across multiple stages:
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+- **Phase 1:** Basic UI for browsing book data from the Open Library API  
+- **Phase 2:** Advanced search functionality and in-memory favourites system  
+- **Phase 3:** User authentication using JWT and persistent favourites storage via a secured Web API  
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+Only registered users can access the application, and authenticated users can save and retrieve their favourites across sessions and devices.
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+## 🚀 Features
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- 🔍 Search books using Open Library API  
+- 📚 View detailed book information  
+- ❤️ Add / remove favourites  
+- 🔐 User authentication (JWT)  
+- ☁️ Persistent favourites (user-based storage)  
+- 🎨 Responsive UI with Bootstrap / Bootswatch  
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Frontend:** Next.js, React  
+- **Styling:** Bootstrap 5, Bootswatch (Cerulean Theme)  
+- **Backend/API:** Custom Web API with JWT Authentication  
+- **External API:** Open Library Books API  
+- **Deployment:** Vercel  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+## 📝 Notes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+This project demonstrates the integration of modern frontend technologies with secure backend authentication and external APIs to build a complete, user-friendly web application.
